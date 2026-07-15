@@ -245,7 +245,7 @@ https://github.com/amanshukla246
 
 **LinkedIn**
 
- linkedin.com/in/aman-shukla246 
+https://linkedin.com/in/aman-shukla246 
  
 ---
 
